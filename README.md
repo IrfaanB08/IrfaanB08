@@ -16,7 +16,6 @@ Computer science student at **Asia Pacific University (APU)**, Kuala Lumpur, spe
 ## Certificates
 
 - Google Data Analytics Certificate (Coursera), November 2026
-- Microsoft Power BI Data Analyst (Coursera), in progress
 - Red Hat System Administration I (RH124), course attendance, August 2026
 
 ## Languages
